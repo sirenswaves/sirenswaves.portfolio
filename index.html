@@ -128,7 +128,6 @@ function show(i){
  nl.style.opacity=0;setTimeout(function(){nl.textContent=labels[i];nl.style.opacity=1},350);idx=i}
 nx.addEventListener('click',function(){var n=(idx+1)%3;scrollTo({top:[2,3,4][n]*innerHeight,behavior:n?'smooth':'auto'})});
 pv[0].classList.add('on');pt[0].classList.add('on');
-pv[0].addEventListener('loadedmetadata',function(){pv[0].currentTime=Math.min(1.2,pv[0].duration/2)},{once:true});
 function go(y){scrollTo({top:y*innerHeight,behavior:'smooth'})}
 $('#go1').addEventListener('click',function(e){e.preventDefault();go(2)});
 $('#go2').addEventListener('click',function(e){e.preventDefault();go(6.9)});
