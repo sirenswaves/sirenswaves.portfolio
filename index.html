@@ -15,9 +15,10 @@ a{color:inherit;text-decoration:none}
 a:focus-visible,button:focus-visible{outline:2px solid #222;outline-offset:4px}
 video.b{pointer-events:none;transform:scale(var(--k,1));transform-origin:50% 0;position:absolute;left:-151px;top:0;width:2202px;height:1229px;object-fit:cover;opacity:0}
 #v1{opacity:1;z-index:1}#pl{position:absolute;inset:0;z-index:2;opacity:0;pointer-events:none}#v5{z-index:3}#v6{z-index:4;transition:opacity 1.4s ease}
-#pl>img{position:absolute;left:0;top:0;width:1920px;height:1201px}
+#device{position:absolute;inset:0;transform:scaleX(1.106);transform-origin:center top}
+#device>img{position:absolute;left:0;top:0;width:1920px;height:1201px}
 #scr{position:absolute;left:501px;top:224px;width:918px;height:571px;background:#000;overflow:hidden;border-radius:4px}
-#scr video{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;opacity:0;transition:opacity .7s ease}
+#scr video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .7s ease}
 #scr video.on,.pt.on{opacity:1}
 .pt{left:90px;width:296px;white-space:normal;text-align:justify;opacity:0;transition:opacity .7s ease}
 #nx{position:absolute;left:1592px;top:428px;width:147px;padding:0;border:0;background:none;font:inherit;text-transform:inherit;text-align:left;color:#222;cursor:pointer;pointer-events:auto}
@@ -46,12 +47,12 @@ video.b{pointer-events:none;transform:scale(var(--k,1));transform-origin:50% 0;p
   <p>я соединяю strategy, web design, motion и interaction. чтобы создавать сайты, где каждое движение имеет смысл.</p>
  </div>
  <div id="pl" class="l">
-  <img src="media/plate.jpg" alt="">
+  <div id="device"><img src="media/plate.jpg" alt="">
   <div id="scr">
    <video muted loop playsinline preload="auto" src="media/p1.mp4"></video>
    <video muted loop playsinline preload="auto" src="media/p2.mp4"></video>
    <video muted loop playsinline preload="auto" src="media/p3.mp4"></video>
-  </div>
+  </div></div>
   <p class="t pt" style="top:417px">мое портфолио целиком</p>
   <p class="t pt" style="top:427px">продюсерская компания, которая открывает новые имена и ведёт артистов к звёздному статусу. концепция сайта строится на метафоре дирижёра: компания — стратег и проводник, звёзды — этапы роста, а дирижёрская палочка объединяет их в путь от неизвестности к признанию.</p>
   <p class="t pt" style="top:427px">сайт про шарлотту перриан</p>
